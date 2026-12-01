@@ -10,33 +10,69 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
- 
- ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
- ## OUTPUT
+Step 1: Set Up Reference Axes & Base Grid
+
+1. Draw primary vertical and horizontal centerline axes intersecting at the origin (0, 0). 
+2. Offset the main vertical centerline to the left and right by 50���� to establish parallel centerlines at �� =− 50 and �� =+ 50. 
+3. Offset the main horizontal centerline up and down by 60���� to establish horizontal lines at �� =+ 60 and �� =− 60. 
+4. Mark the 6 outer hole centers: 
+Top-left: (− 50, 60) 
+Top-right: (50, 60) 
+Middle-left: (− 70, 0) (offset 20���� further left from �� =− 50) 
+Middle-right: (70, 0) (offset 20���� further right from �� =+ 50) 
+Bottom-left: (− 50, − 60) 
+Bottom-right: (50, − 60) 
+
+
+Step 2: Draw Central Geometry 
+
+1. From center origin (0, 0):
+* Draw the innermost circle with radius **��16**. 
+* Draw concentric reference circles with radii **��21**,** ��32**, and **��40**. 
+2. Construct the central web pattern: 
+* Draw vertical parallel offset lines at �� =± 3 (total gap width 6����) through the center. 
+* Construct 6 radial slots/spokes within the annular region between **��21** and **��32**.
+
+<img width="662" height="547" alt="Screenshot 2026-12-01 174505" src="https://github.com/user-attachments/assets/e6dc9742-726e-4bcb-9f27-6b48ac2f763c" />
+
+
+Step 3: Construct Outer Circular Features 
+
+1. Hole Circles: 
+Draw circles of radius **��15** at all 6 outer center points. 
+2. Outer Bosses: 
+* At top-left (− 50, 60), top-right (50, 60), bottom-left (− 50, − 60), and bottom-right (50, − 60), draw outer arcs of radius **��21**. 
+* At middle-left (− 70, 0) and middle-right (70, 0), draw outer concentric circles of radius **��20**.
+
+
+Step 4: Connect Tangent Lines & Fillets 
+
+1. Outer Straight Tangents: 
+Draw straight line segments tangent 
+to the outer arcs connecting: 
+* Top-left arc (��21) to middle-left arc (��20). * Bottom-left arc (��21) to middle-left arc (��20). * Top-right arc (��21) to middle-right arc (��20). * Bottom-right arc (��21) to middle-right arc (��20). 
+2. Top & Bottom Inner Fillets: 
+Create internal tangent fillets of radius **��20 ** connecting the top-left arc (��21) and top-right arc ( ��21), resting smoothly against the central **��40** boundary.
+Create identical **��20** internal fillets at the bottom connecting the bottom-left arc (��21) and bottom-right arc (��21). 
+
+<img width="647" height="597" alt="Screenshot 2026-12-01 174549" src="https://github.com/user-attachments/assets/2f32c623-104e-4bce-951e-017a69a8c59f" />
+
+Step 5: Final Cleanup & Dimensioning 
+
+1. Trim all overlapping construction geometry to leave a clean outer boundary and inner features. 
+2. Apply centerlines, dimensions, hatch/shading, and radius annotations matching the technical drawing.
+
+<img width="435" height="335" alt="Screenshot 2026-12-01 174638" src="https://github.com/user-attachments/assets/c4fc62ac-96d0-48d2-a78c-4e07d51f2e31" />
+
+
  
+ ## OUTPUT
+
+<img width="752" height="551" alt="Screenshot 2026-12-01 174700" src="https://github.com/user-attachments/assets/3cdaa99f-7a2f-448a-b691-9a2b2fdf9f84" />
+
+ 
+<img width="992" height="697" alt="Screenshot 2026-12-01 175251" src="https://github.com/user-attachments/assets/d4684fce-46b2-4619-859a-bb5ca7998cab" />
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
